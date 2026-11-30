@@ -4,10 +4,10 @@
 
 <h1 align="center">Hi 👋, I am Farhan Hibatullah</h1>
 
-<h3 align="center">Full-Stack Engineer & 3D Creator @ RS Ananda</h3>
+<h3 align="center">Full-Stack Engineer & 3D Creator</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C9D1D9&center=true&vCenter=true&width=680&lines=+%3E+Full-Stack+Architect+%40+RS+Ananda+Bekasi;%3E+Offline-First+Engines+%26+Local-First+AI;%3E+Crafting+Immersive+3D+Virtual+Worlds+in+Roblox;%3E+If+It+Compiles%2C+It+Stays;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C9D1D9&center=true&vCenter=true&width=680&lines=+%3E+Full-Stack+Architect+%26+3D+Creator;%3E+Offline-First+Engines+%26+Local-First+AI;%3E+Crafting+Immersive+3D+Virtual+Worlds+in+Roblox;%3E+If+It+Compiles%2C+It+Stays;" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <img align="right" src="assets/astro-dev.png" width="260" alt="Developer"/>
 
-I am **Farhan Hibatullah**, Full-Stack Engineer & 3D Creator at **RS Ananda Bekasi**.
+I am **Farhan Hibatullah**, Full-Stack Engineer & 3D Creator.
 
 My engineering work sits at the intersection of mission-critical system reliability and fluid, high-craft user interaction:
 
@@ -73,9 +73,9 @@ Clean architecture, zero-latency execution, and systems that hold under high con
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 RS Ananda Healthcare Portal</h3>
+      <h3>🏥 Hospital Healthcare Portal</h3>
       <p><b>Enterprise Hospital Booking & Clinical Registry</b></p>
-      <p>High-availability hospital portal for RS Ananda Bekasi. Built dynamic specialist directories with instant AJAX filtering, 3-step booking flow with direct-doctor bypass, and automated kiosk barcode ticketing.</p>
+      <p>High-availability hospital portal. Built dynamic specialist directories with instant AJAX filtering, 3-step booking flow with direct-doctor bypass, and automated kiosk barcode ticketing.</p>
       <p><code>Laravel 11</code> <code>Tailwind CSS v4</code> <code>Vite</code> <code>Alpine.js</code> <code>MySQL</code></p>
     </td>
     <td width="50%" valign="top">
